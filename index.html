@@ -1,189 +1,483 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="UTF-8">
-  <title>Hüseyin'in Kişisel Web Sitesi</title>
-  <link href="https://googleapis.com" rel="stylesheet">
-  <style>
-    * { 
-      box-sizing: border-box; 
-      margin: 0; 
-      padding: 0; 
-      font-family: 'Inter', sans-serif !important;
-    }
-    
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      background-color: #ffffff;
-      overflow-x: hidden;
-    }
-
-    /* Sayfaları yukarıdan aşağıya tertemiz sıralar */
-    #sayfa-listesi {
-      display: flex;
-      flex-direction: column;
-      width: 100%;
-    }
-
-    /* Her bir sayfanın içindeki tüm verilerin ve beyaz arka planın görünmesini sağlar */
-    #sayfa-listesi > div {
-      width: 100% !important;
-      min-height: 100vh !important;
-      height: auto !important;
-      position: relative !important;
-      left: 0 !important;
-      top: 0 !important;
-      background-color: #ffffff !important;
-      border-bottom: 2px solid #e2e8f0;
-    }
-
-    .tiklanabilir {
-      cursor: pointer !important;
-      z-index: 999999 !important;
-      pointer-events: auto !important;
-    }
-    .tiklanabilir:hover {
-      text-decoration: underline !important;
-      opacity: 0.7;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolyo - Hüseyin Karadeniz</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #1a1a1a;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        img {
+            object-fit: cover;
+        }
+    </style>
 </head>
 <body>
 
-  <div id="sayfa-listesi">
-    <div style="width: 1366px; height: 898px; position: relative; background: #F1F5F9; overflow: hidden">
-  <div style="width: 1366px; height: 160px; left: 0px; top: 0px; position: absolute; background: #0A1324; overflow: hidden">
-    <div style="width: 580px; left: 417px; top: 48px; position: absolute; color: white; font-size: 40px; font-family: Inter; font-weight: 700; line-height: 48px; word-wrap: break-word">Hüseyinin Kişisel Web Sitesi                     <br/><br/> </div>
-    <div style="width: 851px; height: 45px; left: 210px; top: 99px; position: absolute; overflow: hidden">
-      <div style="left: 232px; top: 10.50px; position: absolute; color: white; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 24px; word-wrap: break-word">Hakkımda</div>
-      <div style="left: 44px; top: 10px; position: absolute; color: white; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 24px; word-wrap: break-word"><br/><br/></div>
-      <div style="left: 341px; top: 10.50px; position: absolute; color: white; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 24px; word-wrap: break-word">Eğitimim</div>
-      <div style="left: 430px; top: 10px; position: absolute; color: white; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 24px; word-wrap: break-word">Yeteneklerim</div>
-      <div style="left: 553px; top: 10.50px; position: absolute; color: white; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 24px; word-wrap: break-word">Projelerim</div>
-      <div style="left: 675px; top: 10px; position: absolute; color: white; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 24px; word-wrap: break-word">İletişim</div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 40px; padding: 20px 0;">
+
+  <!-- 01 / ANA SAYFA -->
+  <div id="anasayfa" style="width: 1366px; height: 898px; position: relative; background: #98E0FA; overflow: hidden">
+    <div style="width: 1366px; height: 88px; left: 0px; top: 0px; position: absolute; background: #20687C">
+      <div style="left: 80px; top: 30px; position: absolute; color: #F2F2EB; font-size: 20px; font-family: Inter, sans-serif; font-weight: 600; line-height: 28px;">Hüseyin’in Kişisel Web Sitesi</div>
+      <div style="left: 797px; top: 32px; position: absolute; overflow: hidden; justify-content: flex-start; align-items: center; gap: 30px; display: inline-flex">
+        <a href="#hakkimda" style="text-decoration: none; color: #DCE4DD; font-size: 16px; font-family: Inter, sans-serif; font-weight: 500; line-height: 24px;">Hakkımda</a>
+        <a href="#egitim" style="text-decoration: none; color: #DCE4DD; font-size: 16px; font-family: Inter, sans-serif; font-weight: 500; line-height: 24px;">Eğitimim</a>
+        <a href="#yeteneklerim" style="text-decoration: none; color: #DCE4DD; font-size: 16px; font-family: Inter, sans-serif; font-weight: 500; line-height: 24px;">Yeteneklerim</a>
+        <a href="#projelerim" style="text-decoration: none; color: #DCE4DD; font-size: 16px; font-family: Inter, sans-serif; font-weight: 500; line-height: 24px;">Projelerim</a>
+        <a href="#iletisim" style="text-decoration: none; color: #DCE4DD; font-size: 16px; font-family: Inter, sans-serif; font-weight: 500; line-height: 24px;">İletişim</a>
+      </div>
+      <div style="width: 1366px; height: 1px; left: 0px; top: 87px; position: absolute; background: #3C4641"></div>
     </div>
-  </div>
-  <div style="width: 2376px; height: 59px; left: 1871px; top: 983px; position: absolute; transform: rotate(180deg); transform-origin: top left"></div>
-  <div style="width: 832px; height: 142px; left: 47px; top: 173.50px; position: absolute; color: black; font-size: 40px; font-family: Jomolhari; font-weight: 400; line-height: 32px; word-wrap: break-word">Kişisel Web Siteme   Hoş Geldiniz  <br/><br/><br/><br/><br/></div>
-  <div style="width: 1315px; height: 284px; left: 47px; top: 315.50px; position: absolute; color: black; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 32px; word-wrap: break-word">Bu sitede benim  hakkımda birçok bilgi öğrenebilirsiniz kendi bilgilerimi içeren hakkımda kısmına gidebilir ğördügüm eğitim hakkında bilgi için eğitimim ekranına gidebilir ne konularda iyi olduğumu öğrenmek için yeteneklerim kısmına yaptığım projeler ve uygulamalar için projelerim kısmına ve bana ulaşmak için iletişim sayfasına göz atabilirsiniz.<br/><br/><br/><br/></div>
-</div>
-<div style="width: 1366px; height: 900px; position: relative; background: #F1F5F9; overflow: hidden">
-  <div style="width: 1366px; height: 160px; left: 0px; top: 0px; position: absolute; background: #0A1324; overflow: hidden">
-    <div style="left: 470px; top: 32px; position: absolute; color: white; font-size: 40px; font-family: Inter; font-weight: 700; line-height: 48px; word-wrap: break-word">Hakkımda Sayfası<br/></div>
-    <div style="width: 851px; height: 45px; left: 174px; top: 92px; position: absolute; overflow: hidden">
-      <div style="left: 231px; top: 10px; position: absolute; color: white; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 24px; word-wrap: break-word">Ana Sayfa<br/></div>
-      <div style="left: 341px; top: 10.50px; position: absolute; color: white; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 24px; word-wrap: break-word">Eğitimim</div>
-      <div style="left: 430px; top: 10px; position: absolute; color: white; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 24px; word-wrap: break-word">Yeteneklerim</div>
-      <div style="left: 553px; top: 10.50px; position: absolute; color: white; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 24px; word-wrap: break-word">Projelerim</div>
-      <div style="left: 675px; top: 10px; position: absolute; color: white; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 24px; word-wrap: break-word">İletişim</div>
+
+    <div style="width: 1206px; height: 640px; left: 80px; top: 87px; position: absolute; border-radius: 32px">
+      <div style="width: 668px; left: 0px; top: 46px; position: absolute; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 25px; display: inline-flex">
+        <div style="width: 179px; height: 26px; position: relative; border-radius: 19px"></div>
+        <div>
+          <span style="color: #142724; font-size: 64px; font-family: Inter, sans-serif; font-weight: 700; line-height: 70px;">Kişisel Web Siteme<br/></span>
+          <span style="color: #37949A; font-size: 64px; font-family: Inter, sans-serif; font-weight: 700; line-height: 70px;">Hoş Geldiniz</span>
+        </div>
+        <div style="width: 618px; color: #40524B; font-size: 20px; font-family: Inter, sans-serif; font-weight: 400; line-height: 33px;">
+          Bu sitede benim hakkımda birçok bilgi öğrenebilirsiniz; kendi bilgilerimi içeren hakkımda kısmına gidebilir, gördüğüm eğitim hakkında bilgi için eğitimim ekranına gidebilir, ne konularda iyi olduğumu öğrenmek için yeteneklerim kısmına, yaptığım projeler ve uygulamalar için projelerim kısmına ve bana ulaşmak için iletişim sayfasına göz atabilirsiniz.
+        </div>
+      </div>
+
+      <!-- Hoş Geldiniz Görsel Kutusu -->
+      <div style="width: 428px; height: 440px; left: 778px; top: 72px; position: absolute; background: #FAFAF6; overflow: hidden; border-radius: 24px; outline: 1px #D5DDD5 solid; outline-offset: -1px">
+        <img style="width: 100%; height: 100%; left: 0px; top: 0px; position: absolute; object-fit: cover;" src="hosgeldiniz.png" alt="Hoş Geldiniz" />
+      </div>
+
+      <!-- Alt Dekoratif Kartlar -->
+      <div style="width: 408px; height: 104px; left: 0px; top: 532px; position: absolute; overflow: hidden; justify-content: flex-start; align-items: flex-start; gap: 16px; display: inline-flex">
+        <div style="width: 196px; height: 104px; position: relative; overflow: hidden; border-radius: 12px; background: #D2E2D9">
+          <div style="width: 196px; height: 46.27px; left: 0px; top: 57.73px; position: absolute; background: #387E7C"></div>
+          <div style="width: 79px; height: 20.11px; left: 117px; top: 68.64px; position: absolute; background: #193D38"></div>
+          <div style="width: 14px; height: 26px; left: 147px; top: 48px; position: absolute; background: #F4E8C8"></div>
+          <div style="width: 10px; height: 9px; left: 149px; top: 39px; position: absolute; background: #F4E8C8"></div>
+          <div style="width: 14px; height: 6px; left: 147px; top: 33px; position: absolute; background: #193D38"></div>
+        </div>
+        <div style="width: 196px; height: 104px; position: relative; overflow: hidden; border-radius: 12px; background: #D2E2D9">
+          <div style="width: 196px; height: 60.13px; left: 0px; top: 43.87px; position: absolute; background: #193D38"></div>
+          <div style="width: 196px; height: 50.01px; left: 0px; top: 53.99px; position: absolute; background: #387E7C"></div>
+          <div style="width: 196px; height: 26.48px; left: 0px; top: 77.52px; position: absolute; background: rgba(210, 226, 217, 0.18)"></div>
+        </div>
+      </div>
     </div>
-  </div>
-  <div style="width: 884px; height: 297px; left: 58px; top: 224px; position: absolute; color: black; font-size: 64px; font-family: Inter; font-weight: 700; line-height: 32px; word-wrap: break-word">Ben Kimim<br/><br/><br/></div>
-  <div style="width: 1292px; height: 126px; left: 37px; top: 370px; position: absolute; color: black; font-size: 20px; font-family: Inter; font-weight: 700; line-height: 32px; word-wrap: break-word">Adım hüseyin karadeniz 16 yaşında türkiyenin istanbul esenyurt ilçesinde 2010 yıllında doğdum ailem ile beraber yaşıyorum ve 11. sınıfa gitmekdeyim babam restoran işiyle annem ise iplik işinde çalışmakda eğitimimi kıraç mesleki ve tekniki lisesinde devam ettiyorum notlarım genel olarak 73 ile 74 arasında devam etmekde tatil günleri babamın yanında çalışıyorum .   </div>
-  <div style="width: 1292px; height: 439px; left: 37px; top: 496px; position: absolute; color: black; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 32px; word-wrap: break-word">Bilişim bölümü okuyorum ve css html c++ sharp gibi bir çok dilde öğrenim alıyorum ve bunu devam ettirmeyi ve öğrenmeyi hedefliyorum.<br/></div>
-</div>
-<div style="width: 1366px; height: 900px; position: relative; background: #F1F5F9; overflow: hidden">
-  <div style="width: 1366px; height: 160px; left: 1px; top: 0px; position: absolute; background: #0A1324; overflow: hidden">
-    <div style="width: 552px; left: 527px; top: 37px; position: absolute; color: white; font-size: 40px; font-family: Inter; font-weight: 700; line-height: 48px; word-wrap: break-word">Eğitimim Sayfası<br/> </div>
-    <div style="width: 851px; height: 45px; left: 206px; top: 88px; position: absolute; overflow: hidden">
-      <div style="left: 232px; top: 10.50px; position: absolute; color: white; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 24px; word-wrap: break-word">Hakkımda</div>
-      <div style="left: 341px; top: 10.50px; position: absolute; color: white; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 24px; word-wrap: break-word">Eğitimim</div>
-      <div style="left: 430px; top: 10px; position: absolute; color: white; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 24px; word-wrap: break-word">Yeteneklerim</div>
-      <div style="left: 553px; top: 10.50px; position: absolute; color: white; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 24px; word-wrap: break-word">Projelerim</div>
-      <div style="left: 675px; top: 10px; position: absolute; color: white; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 24px; word-wrap: break-word">İletişim</div>
+
+    <div style="width: 1366px; height: 72px; left: 0px; top: 826px; position: absolute; background: #20687C; overflow: hidden">
+      <div style="width: 1366px; height: 1px; left: 0px; top: 0px; position: absolute; background: #3C4641"></div>
+      <div style="left: 80px; top: 25px; position: absolute; color: #DCE4DD; font-size: 14px; font-family: Inter, sans-serif; font-weight: 500; line-height: 22px;">Hüseyin Karadeniz</div>
+      <div style="left: 1171px; top: 27px; position: absolute; color: #C1CFC4; font-size: 12px; font-family: Inter, sans-serif; font-weight: 600; line-height: 18px; letter-spacing: 1.10px;">01  /  ANA SAYFA</div>
     </div>
-  </div>
-  <div style="width: 1419px; height: 101px; left: -258px; top: 198px; position: absolute; text-align: center; color: black; font-size: 64px; font-family: Inter; font-weight: 700; line-height: 34px; word-wrap: break-word">Eğitimim Hakkında Bilgiler</div>
-  <div style="width: 1047px; height: 355px; left: 25px; top: 299px; position: absolute"><span style="color: black; font-size: 36px; font-family: Heebo; font-weight: 500; line-height: 32px; word-wrap: break-word">Eğitim Görünen Okul Bilgisi :</span><span style="color: black; font-size: 36px; font-family: Hepta Slab; font-weight: 500; line-height: 32px; word-wrap: break-word"> Kıraç Borsa Mesleki Ve Tekniki Anadolu Lisesi<br/></span></div>
-  <div style="width: 1041px; height: 284px; left: 20px; top: 397px; position: absolute"><span style="color: black; font-size: 40px; font-family: Heebo; font-weight: 500; line-height: 32px; word-wrap: break-word">Eğitim Durumu : </span><span style="color: black; font-size: 40px; font-family: Hepta Slab; font-weight: 500; line-height: 32px; word-wrap: break-word">Devam Etmekde.<br/></span></div>
-  <div style="width: 1041px; height: 284px; left: 20px; top: 477px; position: absolute"><span style="color: black; font-size: 40px; font-family: Heebo; font-weight: 500; line-height: 32px; word-wrap: break-word">Sınıfta Kalma Durumu : </span><span style="color: black; font-size: 40px; font-family: Hepta Slab; font-weight: 500; line-height: 32px; word-wrap: break-word">Bulunmamakda</span><span style="color: black; font-size: 40px; font-family: Heebo; font-weight: 500; line-height: 32px; word-wrap: break-word">.<br/></span></div>
-</div>
-<div style="width: 1366px; height: 900px; position: relative; background: #F1F5F9; overflow: hidden">
-  <div style="width: 1366px; height: 160px; left: 0px; top: 0px; position: absolute; background: #0A1324; overflow: hidden">
-    <div style="width: 552px; left: 494px; top: 31px; position: absolute; color: white; font-size: 40px; font-family: Inter; font-weight: 700; line-height: 48px; word-wrap: break-word">Yeteneklerim Sayfası<br/> </div>
-    <div style="width: 851px; height: 45px; left: 212px; top: 82px; position: absolute; overflow: hidden">
-      <div style="left: 232px; top: 10.50px; position: absolute; color: white; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 24px; word-wrap: break-word">Hakkımda</div>
-      <div style="left: 44px; top: 10px; position: absolute; color: white; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 24px; word-wrap: break-word"><br/></div>
-      <div style="left: 341px; top: 10.50px; position: absolute; color: white; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 24px; word-wrap: break-word">Eğitimim</div>
-      <div style="left: 430px; top: 10px; position: absolute; color: white; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 24px; word-wrap: break-word">Yeteneklerim</div>
-      <div style="left: 553px; top: 10.50px; position: absolute; color: white; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 24px; word-wrap: break-word">Projelerim</div>
-      <div style="left: 675px; top: 10px; position: absolute; color: white; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 24px; word-wrap: break-word">İletişim</div>
-    </div>
-  </div>
-  <div style="width: 1272px; height: 57px; left: 30px; top: 196px; position: absolute; color: black; font-size: 64px; font-family: Inter; font-weight: 700; line-height: 32px; word-wrap: break-word">Yeteneklerim ( Özelliklerim )</div>
-  <div style="width: 1073px; height: 403px; left: 30px; top: 279px; position: absolute"><span style="color: black; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 32px; word-wrap: break-word">CSS ( başlangıc seviyesinde )  <br/>Html ( başlangıc seviyesinde )  <br/>C++ ( Orta düzeyde )  <br/>SolidWorks ( acemi - orta düzeyde )  <br/>Python ( acemi - orta düzeyde )   <br/></span><span style="color: black; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 32px; word-wrap: break-word"><br/><br/><br/></span></div>
-</div>
-<div style="width: 1366px; height: 900px; position: relative; background: #F1F5F9; overflow: hidden">
-  <div style="width: 1366px; height: 160px; left: 0px; top: 0px; position: absolute; background: #0A1324; overflow: hidden">
-    <div style="width: 552px; left: 535px; top: 25px; position: absolute; color: white; font-size: 40px; font-family: Inter; font-weight: 700; line-height: 48px; word-wrap: break-word">Projelerim Sayfası<br/><br/><br/> </div>
-    <div style="width: 851px; height: 45px; left: 236px; top: 76px; position: absolute; overflow: hidden">
-      <div style="left: 232px; top: 10.50px; position: absolute; color: white; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 24px; word-wrap: break-word">Hakkımda</div>
-      <div style="left: 341px; top: 10.50px; position: absolute; color: white; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 24px; word-wrap: break-word">Eğitimim</div>
-      <div style="left: 430px; top: 10px; position: absolute; color: white; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 24px; word-wrap: break-word">Yeteneklerim</div>
-      <div style="left: 553px; top: 10.50px; position: absolute; color: white; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 24px; word-wrap: break-word">Projelerim</div>
-      <div style="left: 675px; top: 10px; position: absolute; color: white; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 24px; word-wrap: break-word">İletişim</div>
-    </div>
-  </div>
-  <div style="width: 1135px; height: 57px; left: 23px; top: 225px; position: absolute; color: black; font-size: 64px; font-family: Inter; font-weight: 700; line-height: 32px; word-wrap: break-word">Projelerim<br/></div>
-  <div style="width: 1321px; height: 403px; left: 0px; top: 308px; position: absolute"><span style="color: black; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 32px; word-wrap: break-word">C++ sharp dilinde kütüphane öğrenci kayıt sistemi ( </span><span style="color: #002BFF; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 32px; word-wrap: break-word">Tamamlandı</span><span style="color: black; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 32px; word-wrap: break-word"> )  <br/>C++ sharp dilinde restoran uygulaması ( </span><span style="color: #002BFF; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 32px; word-wrap: break-word">Tamamlandı</span><span style="color: black; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 32px; word-wrap: break-word"> )  <br/>C++ sharp dilinde araç kiralama sistemi ( </span><span style="color: #002BFF; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 32px; word-wrap: break-word">Tamamlandı </span><span style="color: black; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 32px; word-wrap: break-word">)  <br/>Figma ile kişisel web sitesi yapma düzenleme html ve css kullanarak özelleştirme  ( </span><span style="color: #30AC38; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 32px; word-wrap: break-word">Devam Ediyor</span><span style="color: black; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 32px; word-wrap: break-word"> )  <br/></span><span style="color: black; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 32px; word-wrap: break-word"><br/><br/><br/><br/></span></div>
-</div>
-<div style="width: 1366px; height: 900px; position: relative; background: #F1F5F9; overflow: hidden">
-  <div style="width: 1366px; height: 160px; left: 0px; top: 0px; position: absolute; background: #0A1324; overflow: hidden">
-    <div style="width: 552px; left: 494px; top: 31px; position: absolute; color: white; font-size: 40px; font-family: Inter; font-weight: 700; line-height: 48px; word-wrap: break-word">İletişim Sayfası<br/></div>
-    <div style="width: 851px; height: 45px; left: 181px; top: 82px; position: absolute; overflow: hidden">
-      <div style="left: 232px; top: 10.50px; position: absolute; color: white; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 24px; word-wrap: break-word">Hakkımda</div>
-      <div style="left: 341px; top: 10.50px; position: absolute; color: white; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 24px; word-wrap: break-word">Eğitimim</div>
-      <div style="left: 430px; top: 10px; position: absolute; color: white; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 24px; word-wrap: break-word">Yeteneklerim</div>
-      <div style="left: 553px; top: 10.50px; position: absolute; color: white; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 24px; word-wrap: break-word">Projelerim</div>
-      <div style="left: 675px; top: 10px; position: absolute; color: white; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 24px; word-wrap: break-word">İletişim</div>
-    </div>
-  </div>
-  <div style="width: 1272px; height: 57px; left: 10px; top: 230px; position: absolute; color: black; font-size: 64px; font-family: Inter; font-weight: 700; line-height: 32px; word-wrap: break-word">İletişim Bilgileri Sayfası</div>
-  <div style="width: 1073px; height: 403px; left: 10px; top: 313px; position: absolute"><span style="color: black; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 32px; word-wrap: break-word">Gmail : huseyinkaradeniz@gmail.com  <br/>Cep Telefonu : 555555555  <br/></span><span style="color: black; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 32px; word-wrap: break-word">  <br/><br/><br/><br/></span></div>
-</div>
   </div>
 
-  <script>
-    // Tasarımın içindeki en geniş elemanı ölçüp açılan ekrana sıfıra sıfır sığdırır
-    function ekranaSigdir() {
-      var icerik = document.querySelector('#sayfa-listesi > div > div');
-      if (icerik && icerik.offsetWidth > 0) {
-        document.body.style.zoom = window.innerWidth / icerik.offsetWidth;
-      }
-    }
-    ekranaSigdir();
-    window.onresize = ekranaSigdir;
+  <!-- 02 / HAKKIMDA SAYFASI -->
+  <div id="hakkimda" style="width: 1366px; height: 900px; position: relative; background: #94D561; overflow: hidden">
+    <div style="width: 1366px; height: 93px; left: 0px; top: 0px; position: absolute; background: #193D38; overflow: hidden">
+      <div style="left: 80px; top: 32px; position: absolute; color: #F2F2EB; font-size: 20px; font-family: Inter, sans-serif; font-weight: 600; line-height: 28px;">Hakkımda Sayfası</div>
+      <div style="width: 851px; height: 45px; left: 421px; top: 24px; position: absolute; overflow: hidden">
+        <a href="#anasayfa" style="text-decoration: none; left: 231px; top: 10px; position: absolute; color: white; font-size: 16px; font-family: Inter, sans-serif; font-weight: 500; line-height: 24px;">Ana Sayfa</a>
+        <a href="#egitim" style="text-decoration: none; left: 341px; top: 10px; position: absolute; color: white; font-size: 16px; font-family: Inter, sans-serif; font-weight: 500; line-height: 24px;">Eğitimim</a>
+        <a href="#yeteneklerim" style="text-decoration: none; left: 430px; top: 10px; position: absolute; color: white; font-size: 16px; font-family: Inter, sans-serif; font-weight: 500; line-height: 24px;">Yeteneklerim</a>
+        <a href="#projelerim" style="text-decoration: none; left: 553px; top: 10px; position: absolute; color: white; font-size: 16px; font-family: Inter, sans-serif; font-weight: 500; line-height: 24px;">Projelerim</a>
+        <a href="#iletisim" style="text-decoration: none; left: 675px; top: 10px; position: absolute; color: white; font-size: 16px; font-family: Inter, sans-serif; font-weight: 500; line-height: 24px;">İletişim</a>
+      </div>
+    </div>
 
-    // İlgili sayfaya yumuşakça kaydırır
-    function git(sira) {
-      if (sira === 0) {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-        return;
-      }
-      var sayfalar = document.querySelectorAll('#sayfa-listesi > div');
-      if (sayfalar[sira]) {
-        sayfalar[sira].scrollIntoView({ behavior: 'smooth' });
-      }
-    }
+    <div style="width: 582px; left: 80px; top: 170px; position: absolute">
+      <span style="color: #142724; font-size: 64px; font-family: Inter, sans-serif; font-weight: 700; line-height: 70px;">Hakkımda </span>
+      <span style="color: #2F932A; font-size: 64px; font-family: Inter, sans-serif; font-weight: 700; line-height: 70px;">Sayfası</span>
+    </div>
+    <div style="width: 725px; left: 80px; top: 266px; position: absolute; color: #40524B; font-size: 20px; font-family: Inter, sans-serif; font-weight: 400; line-height: 33px;">
+      Bu sitede benim hakkımda birçok bilgi öğrenebilirsiniz; kendi bilgilerimi içeren hakkımda kısmına gidebilir, gördüğüm eğitim hakkında bilgi için eğitimim ekranına gidebilir, ne konularda iyi olduğumu öğrenmek için yeteneklerim kısmına, yaptığım projeler ve uygulamalar için projelerim kısmına ve bana ulaşmak için iletişim sayfasına göz atabilirsiniz.
+    </div>
 
-    // Tüm yazıları tarar ve menü kelimelerini kesin olarak yakalar
-    var tumKutular = document.querySelectorAll('div, span, p');
-    for (var i = 0; i < tumKutular.length; i++) {
-      var yazi = tumKutular[i].innerText ? tumKutular[i].innerText.trim() : '';
+    <!-- Hakkımda Görsel Kutusu -->
+    <div style="width: 458px; height: 510px; left: 850px; top: 150px; position: absolute; background: #346936; overflow: hidden; border-radius: 20px; outline: 1px black solid; outline-offset: -1px">
+      <div style="width: 417px; height: 470px; left: 20px; top: 20px; position: absolute; background: #FFFFFF; overflow: hidden; border-radius: 24px; outline: 1px #D5DDD5 solid; outline-offset: -1px">
+        <img style="width: 100%; height: 100%; left: 0px; top: 0px; position: absolute; object-fit: contain;" src="hakkimda.jpg" alt="Hakkımda" />
+      </div>
+    </div>
+
+    <div style="width: 1366px; height: 72px; left: 0px; top: 828px; position: absolute; background: #193D38; overflow: hidden">
+      <div style="width: 1366px; height: 1px; left: 0px; top: 0px; position: absolute; background: #3C4641"></div>
+      <div style="left: 80px; top: 25px; position: absolute; color: #DCE4DD; font-size: 14px; font-family: Inter, sans-serif; font-weight: 500; line-height: 22px;">Hüseyin Karadeniz</div>
+      <div style="left: 1150px; top: 27px; position: absolute; color: #C1CFC4; font-size: 12px; font-family: Inter, sans-serif; font-weight: 600; line-height: 18px; letter-spacing: 1.10px;">02  /  HAKKIMDA SAYFASI</div>
+    </div>
+  </div>
+
+  <!-- 03 / EĞİTİM SAYFASI -->
+  <div id="egitim" style="width: 1366px; height: 900px; position: relative; background: #BDBDBD; overflow: hidden">
+    <div style="width: 1366px; height: 76px; left: 0px; top: 0px; position: absolute; background: #B3B3B3; overflow: hidden">
+      <div style="left: 80px; top: 26px; position: absolute; color: #2C211C; font-size: 17px; font-family: Inter, sans-serif; font-weight: 600; line-height: 24px;">Eğitim Sayfası</div>
+      <div style="width: 548px; height: 40px; left: 738px; top: 18px; position: absolute; overflow: hidden">
+        <a href="#anasayfa" style="text-decoration: none; left: 66px; top: 10px; position: absolute; color: black; font-size: 15px; font-family: Inter, sans-serif; font-weight: 500; line-height: 20px;">Ana Sayfa</a>
+        <a href="#egitim" style="text-decoration: none; left: 183px; top: 10px; position: absolute; color: black; font-size: 15px; font-family: Inter, sans-serif; font-weight: 600; line-height: 20px;">Eğitim</a>
+        <a href="#yeteneklerim" style="text-decoration: none; left: 263px; top: 10px; position: absolute; color: black; font-size: 15px; font-family: Inter, sans-serif; font-weight: 500; line-height: 20px;">Yeteneklerim</a>
+        <a href="#projelerim" style="text-decoration: none; left: 391px; top: 10px; position: absolute; color: black; font-size: 15px; font-family: Inter, sans-serif; font-weight: 500; line-height: 20px;">Projelerim</a>
+        <a href="#iletisim" style="text-decoration: none; left: 497px; top: 10px; position: absolute; color: black; font-size: 15px; font-family: Inter, sans-serif; font-weight: 500; line-height: 20px;">İletişim</a>
+      </div>
+      <div style="width: 1366px; height: 1px; left: 0px; top: 75px; position: absolute; background: #E6DAD0"></div>
+    </div>
+
+    <div style="left: 42px; top: 112px; position: absolute">
+      <span style="color: #2C211C; font-size: 56px; font-family: Inter, sans-serif; font-weight: 700; line-height: 66px;">Eğitim ve </span>
+      <span style="color: #9D442D; font-size: 56px; font-family: Inter, sans-serif; font-weight: 700; line-height: 66px;">Projeler</span>
+    </div>
+    <div style="left: 44px; top: 191px; position: absolute; color: #66584F; font-size: 18px; font-family: Inter, sans-serif; font-weight: 400; line-height: 28px;">Öğrenim durumum ve üzerinde çalıştığım yazılım projeleri.</div>
+
+    <!-- Projelerim Özeti Kartı -->
+    <div style="width: 720px; height: 272px; left: 44px; top: 228px; position: absolute; background: #FFFDFA; overflow: hidden; border-radius: 20px; outline: 1px #E6DAD0 solid; outline-offset: -1px">
+      <div style="left: 24px; top: 19px; position: absolute; color: #2C211C; font-size: 23px; font-family: Inter, sans-serif; font-weight: 700; line-height: 30px;">Projelerim</div>
       
-      if (yazi.length > 0 && yazi.length < 15) {
-        if (yazi.includes('Ana Sayfa'))    { tumKutular[i].classList.add('tiklanabilir'); tumKutular[i].onclick = function() { git(0); }; }
-        if (yazi.includes('Hakkımda'))     { tumKutular[i].classList.add('tiklanabilir'); tumKutular[i].onclick = function() { git(1); }; }
-        if (yazi.includes('Eğitim'))       { tumKutular[i].classList.add('tiklanabilir'); tumKutular[i].onclick = function() { git(2); }; }
-        if (yazi.includes('Yeteneklerim')) { tumKutular[i].classList.add('tiklanabilir'); tumKutular[i].onclick = function() { git(3); }; }
-        if (yazi.includes('Projelerim'))   { tumKutular[i].classList.add('tiklanabilir'); tumKutular[i].onclick = function() { git(4); }; }
-        if (yazi.includes('İletişim'))     { tumKutular[i].classList.add('tiklanabilir'); tumKutular[i].onclick = function() { git(5); }; }
-      }
-    }
-  </script>
+      <div style="width: 672px; height: 66px; left: 24px; top: 60px; position: absolute; overflow: hidden">
+        <div style="width: 672px; height: 1px; left: 0px; top: 0px; position: absolute; background: #E6DAD0"></div>
+        <div style="left: 0px; top: 10px; position: absolute; color: #2C211C; font-size: 16px; font-family: Inter, sans-serif; font-weight: 600; line-height: 22px;">Araç kiralama uygulaması</div>
+        <div style="left: 0px; top: 34px; position: absolute; color: #66584F; font-size: 13px; font-family: Inter, sans-serif; font-weight: 500; line-height: 18px;">C++</div>
+        <div style="padding: 6px 12px; left: 577px; top: 19px; position: absolute; background: #E7F2E9; border-radius: 14px; display: inline-flex; align-items: center;">
+          <div style="color: #235940; font-size: 12px; font-family: Inter, sans-serif; font-weight: 600; line-height: 16px;">Tamamlandı</div>
+        </div>
+      </div>
+
+      <div style="width: 672px; height: 66px; left: 24px; top: 126px; position: absolute; overflow: hidden">
+        <div style="width: 672px; height: 1px; left: 0px; top: 0px; position: absolute; background: #E6DAD0"></div>
+        <div style="left: 0px; top: 10px; position: absolute; color: #2C211C; font-size: 16px; font-family: Inter, sans-serif; font-weight: 600; line-height: 22px;">Lokanta projesi</div>
+        <div style="left: 0px; top: 34px; position: absolute; color: #66584F; font-size: 13px; font-family: Inter, sans-serif; font-weight: 500; line-height: 18px;">C++</div>
+        <div style="padding: 6px 12px; left: 577px; top: 19px; position: absolute; background: #E7F2E9; border-radius: 14px; display: inline-flex; align-items: center;">
+          <div style="color: #235940; font-size: 12px; font-family: Inter, sans-serif; font-weight: 600; line-height: 16px;">Tamamlandı</div>
+        </div>
+      </div>
+
+      <div style="width: 672px; height: 66px; left: 24px; top: 192px; position: absolute; overflow: hidden">
+        <div style="width: 672px; height: 1px; left: 0px; top: 0px; position: absolute; background: #E6DAD0"></div>
+        <div style="left: 0px; top: 10px; position: absolute; color: #2C211C; font-size: 16px; font-family: Inter, sans-serif; font-weight: 600; line-height: 22px;">Kişisel web sitesi</div>
+        <div style="left: 0px; top: 34px; position: absolute; color: #66584F; font-size: 13px; font-family: Inter, sans-serif; font-weight: 500; line-height: 18px;">HTML ve CSS</div>
+        <div style="padding: 6px 12px; left: 568px; top: 19px; position: absolute; background: #F9EDDB; border-radius: 14px; display: inline-flex; align-items: center;">
+          <div style="color: #774914; font-size: 12px; font-family: Inter, sans-serif; font-weight: 600; line-height: 16px;">Devam ediyor</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Eğitim Bilgileri Kartı -->
+    <div style="width: 720px; height: 218px; left: 44px; top: 520px; position: absolute; background: #FFFDFA; overflow: hidden; border-radius: 20px; outline: 1px #E6DAD0 solid; outline-offset: -1px">
+      <div style="left: 24px; top: 19px; position: absolute; color: #2C211C; font-size: 23px; font-family: Inter, sans-serif; font-weight: 700; line-height: 30px;">Eğitim bilgileri</div>
+      <div style="width: 672px; height: 48px; left: 24px; top: 61px; position: absolute; overflow: hidden">
+        <div style="width: 672px; height: 1px; left: 0px; top: 0px; position: absolute; background: #E6DAD0"></div>
+        <div style="left: 0px; top: 14px; position: absolute; color: #66584F; font-size: 14px; font-family: Inter, sans-serif; font-weight: 500; line-height: 20px;">Okul</div>
+        <div style="left: 325px; top: 13px; position: absolute; color: #2C211C; font-size: 16px; font-family: Inter, sans-serif; font-weight: 600; line-height: 22px;">Kıraç Borsa Mesleki ve Teknik Anadolu Lisesi</div>
+      </div>
+      <div style="width: 672px; height: 48px; left: 24px; top: 109px; position: absolute; overflow: hidden">
+        <div style="width: 672px; height: 1px; left: 0px; top: 0px; position: absolute; background: #E6DAD0"></div>
+        <div style="left: 0px; top: 14px; position: absolute; color: #66584F; font-size: 14px; font-family: Inter, sans-serif; font-weight: 500; line-height: 20px;">Eğitim durumu</div>
+        <div style="padding: 6px 12px; left: 568px; top: 10px; position: absolute; background: #F9EDDB; border-radius: 14px; display: inline-flex; align-items: center;">
+          <div style="color: #774914; font-size: 12px; font-family: Inter, sans-serif; font-weight: 600; line-height: 16px;">Devam ediyor</div>
+        </div>
+      </div>
+      <div style="width: 672px; height: 48px; left: 24px; top: 157px; position: absolute; overflow: hidden">
+        <div style="width: 672px; height: 1px; left: 0px; top: 0px; position: absolute; background: #E6DAD0"></div>
+        <div style="left: 0px; top: 14px; position: absolute; color: #66584F; font-size: 14px; font-family: Inter, sans-serif; font-weight: 500; line-height: 20px;">Sınıf tekrarı</div>
+        <div style="padding: 6px 12px; left: 626px; top: 10px; position: absolute; background: #F5E6DA; border-radius: 14px; display: inline-flex; align-items: center;">
+          <div style="color: #66584F; font-size: 12px; font-family: Inter, sans-serif; font-weight: 600; line-height: 16px;">Yok</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Eğitim Sağ Görsel Kutusu -->
+    <div style="width: 458px; height: 510px; left: 857px; top: 219px; position: absolute; background: #9F9F9F; overflow: hidden; border-radius: 20px; outline: 1px black solid; outline-offset: -1px">
+      <div style="width: 426px; height: 420px; left: 16px; top: 15px; position: absolute; background: #FFFFFF; overflow: hidden; border-radius: 12px; outline: 1px #D5DDD5 solid; outline-offset: -1px">
+        <img style="width: 100%; height: 100%; left: 0px; top: 0px; position: absolute; object-fit: contain;" src="egitim.jpg" alt="Eğitim" />
+      </div>
+      <div style="left: 24px; top: 447px; position: absolute; color: #9D442D; font-size: 28px; font-family: Inter, sans-serif; font-weight: 700; line-height: 35px;">02</div>
+      <div style="left: 71px; top: 456px; position: absolute; color: #2C211C; font-size: 13px; font-family: Inter, sans-serif; font-weight: 600; line-height: 18px;">Tamamlanan proje</div>
+      <div style="width: 1px; height: 23px; left: 230px; top: 454px; position: absolute; background: #D7C4B5"></div>
+      <div style="left: 254px; top: 447px; position: absolute; color: #9D442D; font-size: 28px; font-family: Inter, sans-serif; font-weight: 700; line-height: 35px;">01</div>
+      <div style="left: 297px; top: 456px; position: absolute; color: #2C211C; font-size: 13px; font-family: Inter, sans-serif; font-weight: 600; line-height: 18px;">Devam eden proje</div>
+    </div>
+
+    <div style="width: 1366px; height: 72px; left: 0px; top: 828px; position: absolute; background: #B4B4B4; overflow: hidden">
+      <div style="width: 1366px; height: 1px; left: 0px; top: 0px; position: absolute; background: #E6DAD0"></div>
+      <div style="left: 80px; top: 26px; position: absolute; color: #66584F; font-size: 14px; font-family: Inter, sans-serif; font-weight: 500; line-height: 20px;">Hüseyin Karadeniz</div>
+      <div style="left: 1196px; top: 27px; position: absolute; color: #9D442D; font-size: 12px; font-family: Inter, sans-serif; font-weight: 600; line-height: 18px; letter-spacing: 1.30px;">03  /  EĞİTİM</div>
+    </div>
+  </div>
+
+  <!-- 04 / YETENEKLERİM SAYFASI -->
+  <div id="yeteneklerim" style="width: 1366px; height: 900px; position: relative; background: #BE80F4; overflow: hidden">
+    <div style="width: 1366px; height: 80px; left: 0px; top: 0px; position: absolute; background: #7C2A83; overflow: hidden">
+      <div style="left: 109px; top: 30px; position: absolute; color: white; font-size: 17px; font-family: Inter, sans-serif; font-weight: 700; line-height: 22px;">Yeteneklerim Sayfası</div>
+      <div style="width: 615px; height: 44px; left: 655px; top: 18px; position: absolute; overflow: hidden">
+        <a href="#hakkimda" style="text-decoration: none; width: 69px; left: 160px; top: 12px; position: absolute; color: white; font-size: 14px; font-family: Inter, sans-serif; font-weight: 500; line-height: 20px;">Hakkımda</a>
+        <a href="#egitim" style="text-decoration: none; width: 60px; left: 261px; top: 12px; position: absolute; color: white; font-size: 14px; font-family: Inter, sans-serif; font-weight: 500; line-height: 20px;">Eğitimim</a>
+        <a href="#yeteneklerim" style="text-decoration: none; width: 91px; left: 353px; top: 12px; position: absolute; color: white; font-size: 14px; font-family: Inter, sans-serif; font-weight: 500; line-height: 20px;">Yeteneklerim</a>
+        <a href="#projelerim" style="text-decoration: none; width: 70px; left: 476px; top: 12px; position: absolute; color: white; font-size: 14px; font-family: Inter, sans-serif; font-weight: 500; line-height: 20px;">Projelerim</a>
+        <a href="#iletisim" style="text-decoration: none; left: 560px; top: 12px; position: absolute; color: white; font-size: 14px; font-family: Inter, sans-serif; font-weight: 500; line-height: 20px;">İletişim</a>
+      </div>
+    </div>
+
+    <div style="width: 1174px; height: 245px; left: 104px; top: 110px; position: absolute">
+      <div style="left: 0px; top: 40px; position: absolute">
+        <span style="color: #101B2C; font-size: 76px; font-family: Inter, sans-serif; font-weight: 700; line-height: 92px;">Yeteneklerim </span>
+        <span style="color: #9F31A9; font-size: 76px; font-family: Inter, sans-serif; font-weight: 700; line-height: 92px;">Sayfası</span>
+      </div>
+      <div style="width: 711px; left: 2px; top: 142px; position: absolute; color: #040404; font-size: 24px; font-family: Inter, sans-serif; font-weight: 400; line-height: 30px;">Web geliştirme, programlama ve 3B tasarım alanlarındaki<br/>becerilerim ve mevcut seviyelerim.</div>
+      
+      <!-- Yeteneklerim Sağ Görsel Kutusu -->
+      <div style="width: 398px; height: 245px; left: 776px; top: 0px; position: absolute; background: #262626; border-radius: 20px; overflow: hidden; display: flex; justify-content: center; align-items: center;">
+        <img style="width: 100%; height: 100%; object-fit: contain;" src="yeteneklerim.png" alt="Yeteneklerim" />
+      </div>
+    </div>
+
+    <div style="width: 1174px; height: 428px; left: 96px; top: 375px; position: absolute">
+      <div style="left: 0px; top: 0px; position: absolute; color: #101B2C; font-size: 25px; font-family: Inter, sans-serif; font-weight: 700; line-height: 32px;">Teknik becerilerim</div>
+      <div style="left: 1053px; top: 10px; position: absolute; color: #4A596D; font-size: 11px; font-family: Inter, sans-serif; font-weight: 700; line-height: 16px; letter-spacing: 1.65px;">BECERİ  /  SEVİYE</div>
+
+      <!-- Üst Satır (CSS, HTML, C++) -->
+      <div style="width: 1174px; height: 172px; left: 0px; top: 49px; position: absolute; justify-content: flex-start; align-items: flex-start; gap: 16px; display: inline-flex">
+        <!-- CSS -->
+        <div style="flex: 1 1 0; height: 172px; position: relative; background: #2BAFE8; border-radius: 16px; outline: 1px #007FFF solid; outline-offset: -1px">
+          <div style="width: 48px; height: 48px; left: 22px; top: 20px; position: absolute; background: #FFFFFF; border-radius: 11px; overflow: hidden;">
+            <img style="width: 100%; height: 100%; object-fit: contain;" src="css.png" alt="CSS" />
+          </div>
+          <div style="left: 344px; top: 24px; position: absolute; color: #101B2C; font-size: 12px; font-family: Inter, sans-serif; font-weight: 600; line-height: 16px; letter-spacing: 1px;">01</div>
+          <div style="left: 22px; top: 82px; position: absolute; color: #101B2C; font-size: 25px; font-family: Inter, sans-serif; font-weight: 700; line-height: 32px;">CSS</div>
+          <div style="width: 165px; height: 28px; left: 22px; top: 122px; position: absolute; background: #EFF3F9; border-radius: 14px">
+            <div style="left: 24px; top: 6px; position: absolute; color: #3C5068; font-size: 12px; font-family: Inter, sans-serif; font-weight: 600; line-height: 16px;">Başlangıç seviyesinde</div>
+            <div style="width: 6px; height: 6px; left: 11px; top: 11px; position: absolute; background: #3C5068; border-radius: 9999px"></div>
+          </div>
+        </div>
+
+        <!-- HTML -->
+        <div style="flex: 1 1 0; height: 172px; position: relative; background: #FFA600; border-radius: 16px; outline: 1px #D9E1E9 solid; outline-offset: -1px">
+          <div style="width: 48px; height: 48px; left: 22px; top: 20px; position: absolute; background: #FFFFFF; border-radius: 11px; overflow: hidden;">
+            <img style="width: 100%; height: 100%; object-fit: contain;" src="html.png" alt="HTML" />
+          </div>
+          <div style="left: 342px; top: 24px; position: absolute; color: #101B2C; font-size: 12px; font-family: Inter, sans-serif; font-weight: 600; line-height: 16px; letter-spacing: 1px;">02</div>
+          <div style="left: 22px; top: 82px; position: absolute; color: #101B2C; font-size: 25px; font-family: Inter, sans-serif; font-weight: 700; line-height: 32px;">HTML</div>
+          <div style="width: 165px; height: 28px; left: 22px; top: 122px; position: absolute; background: #EFF3F9; border-radius: 14px">
+            <div style="left: 24px; top: 6px; position: absolute; color: #3C5068; font-size: 12px; font-family: Inter, sans-serif; font-weight: 600; line-height: 16px;">Başlangıç seviyesinde</div>
+            <div style="width: 6px; height: 6px; left: 11px; top: 11px; position: absolute; background: #3C5068; border-radius: 9999px"></div>
+          </div>
+        </div>
+
+        <!-- C++ -->
+        <div style="flex: 1 1 0; height: 172px; position: relative; background: #034BD2; border-radius: 16px; outline: 1px #D9E1E9 solid; outline-offset: -1px">
+          <div style="width: 48px; height: 48px; left: 22px; top: 20px; position: absolute; background: #FFFFFF; border-radius: 11px; overflow: hidden;">
+            <img style="width: 100%; height: 100%; object-fit: contain;" src="ccc.png" alt="C++" />
+          </div>
+          <div style="left: 341px; top: 24px; position: absolute; color: #FFFFFF; font-size: 12px; font-family: Inter, sans-serif; font-weight: 600; line-height: 16px; letter-spacing: 1px;">03</div>
+          <div style="left: 22px; top: 82px; position: absolute; color: #FFFFFF; font-size: 25px; font-family: Inter, sans-serif; font-weight: 700; line-height: 32px;">C++</div>
+          <div style="width: 115px; height: 28px; left: 22px; top: 122px; position: absolute; background: #EEEAFD; border-radius: 14px">
+            <div style="left: 24px; top: 6px; position: absolute; color: #534086; font-size: 12px; font-family: Inter, sans-serif; font-weight: 600; line-height: 16px;">Orta düzeyde</div>
+            <div style="width: 6px; height: 6px; left: 11px; top: 11px; position: absolute; background: #534086; border-radius: 9999px"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Alt Satır (SolidWorks, Python) -->
+      <div style="width: 1174px; height: 172px; left: 0px; top: 237px; position: absolute; justify-content: flex-start; align-items: flex-start; gap: 16px; display: inline-flex">
+        <!-- SolidWorks -->
+        <div style="flex: 1 1 0; height: 172px; position: relative; background: #DE1F1F; border-radius: 16px; outline: 1px #D9E1E9 solid; outline-offset: -1px">
+          <div style="width: 48px; height: 48px; left: 22px; top: 20px; position: absolute; background: #FFFFFF; border-radius: 11px; overflow: hidden;">
+            <img style="width: 100%; height: 100%; object-fit: contain;" src="solid.png" alt="SolidWorks" />
+          </div>
+          <div style="left: 540px; top: 24px; position: absolute; color: #FFFFFF; font-size: 12px; font-family: Inter, sans-serif; font-weight: 600; line-height: 16px; letter-spacing: 1px;">04</div>
+          <div style="left: 22px; top: 82px; position: absolute; color: #FFFFFF; font-size: 25px; font-family: Inter, sans-serif; font-weight: 700; line-height: 32px;">SolidWorks</div>
+          <div style="width: 161px; height: 28px; left: 22px; top: 122px; position: absolute; background: #E6F4EF; border-radius: 14px">
+            <div style="left: 24px; top: 6px; position: absolute; color: #19654F; font-size: 12px; font-family: Inter, sans-serif; font-weight: 600; line-height: 16px;">Acemi – orta düzeyde</div>
+            <div style="width: 6px; height: 6px; left: 11px; top: 11px; position: absolute; background: #19654F; border-radius: 9999px"></div>
+          </div>
+        </div>
+
+        <!-- Python -->
+        <div style="flex: 1 1 0; height: 172px; position: relative; background: #CFC232; border-radius: 16px; outline: 1px #D9E1E9 solid; outline-offset: -1px">
+          <div style="width: 48px; height: 48px; left: 22px; top: 20px; position: absolute; background: #FFFFFF; border-radius: 11px; overflow: hidden;">
+            <img style="width: 100%; height: 100%; object-fit: contain;" src="pyton.png" alt="Python" />
+          </div>
+          <div style="left: 540px; top: 24px; position: absolute; color: #101B2C; font-size: 12px; font-family: Inter, sans-serif; font-weight: 600; line-height: 16px; letter-spacing: 1px;">05</div>
+          <div style="left: 22px; top: 82px; position: absolute; color: #101B2C; font-size: 25px; font-family: Inter, sans-serif; font-weight: 700; line-height: 32px;">Python</div>
+          <div style="width: 161px; height: 28px; left: 22px; top: 122px; position: absolute; background: #E6F4EF; border-radius: 14px">
+            <div style="left: 24px; top: 6px; position: absolute; color: #19654F; font-size: 12px; font-family: Inter, sans-serif; font-weight: 600; line-height: 16px;">Acemi – orta düzeyde</div>
+            <div style="width: 6px; height: 6px; left: 11px; top: 11px; position: absolute; background: #19654F; border-radius: 9999px"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="width: 1366px; height: 72px; left: 0px; top: 828px; position: absolute; background: #7C2A83; overflow: hidden">
+      <div style="width: 1366px; height: 1px; left: 0px; top: 0px; position: absolute; background: #3C4641"></div>
+      <div style="left: 80px; top: 25px; position: absolute; color: #DCE4DD; font-size: 14px; font-family: Inter, sans-serif; font-weight: 500; line-height: 22px;">Hüseyin Karadeniz</div>
+      <div style="left: 1130px; top: 23px; position: absolute; color: #C1CFC4; font-size: 12px; font-family: Inter, sans-serif; font-weight: 600; line-height: 18px; letter-spacing: 1.10px;">04  /  YETENEKLERİM SAYFASI</div>
+    </div>
+  </div>
+
+  <!-- 05 / PROJELERİM SAYFASI -->
+  <div id="projelerim" style="width: 1366px; height: 900px; position: relative; background: #348B62; overflow: hidden">
+    <div style="width: 1366px; height: 80px; left: 0px; top: 0px; position: absolute; background: #46B474; overflow: hidden">
+      <div style="left: 109px; top: 30px; position: absolute; color: white; font-size: 17px; font-family: Inter, sans-serif; font-weight: 700; line-height: 22px;">Projelerim Sayfası</div>
+      <div style="width: 615px; height: 44px; left: 655px; top: 18px; position: absolute; overflow: hidden">
+        <a href="#hakkimda" style="text-decoration: none; width: 69px; left: 160px; top: 12px; position: absolute; color: white; font-size: 14px; font-family: Inter, sans-serif; font-weight: 500; line-height: 20px;">Hakkımda</a>
+        <a href="#egitim" style="text-decoration: none; width: 60px; left: 261px; top: 12px; position: absolute; color: white; font-size: 14px; font-family: Inter, sans-serif; font-weight: 500; line-height: 20px;">Eğitimim</a>
+        <a href="#yeteneklerim" style="text-decoration: none; width: 91px; left: 353px; top: 12px; position: absolute; color: white; font-size: 14px; font-family: Inter, sans-serif; font-weight: 500; line-height: 20px;">Yeteneklerim</a>
+        <a href="#projelerim" style="text-decoration: none; width: 70px; left: 476px; top: 12px; position: absolute; color: white; font-size: 14px; font-family: Inter, sans-serif; font-weight: 500; line-height: 20px;">Projelerim</a>
+        <a href="#iletisim" style="text-decoration: none; left: 560px; top: 12px; position: absolute; color: white; font-size: 14px; font-family: Inter, sans-serif; font-weight: 500; line-height: 20px;">İletişim</a>
+      </div>
+    </div>
+
+    <div style="width: 1174px; height: 146px; left: 88px; top: 108px; position: absolute">
+      <div style="left: -5px; top: -7px; position: absolute">
+        <span style="color: #101B2C; font-size: 76px; font-family: Inter, sans-serif; font-weight: 700; line-height: 92px;">Projelerim </span>
+        <span style="color: #77FF00; font-size: 76px; font-family: Inter, sans-serif; font-weight: 700; line-height: 92px;">Sayfası</span>
+      </div>
+      <div style="left: 0px; top: 101px; position: absolute; color: black; font-size: 24px; font-family: Inter, sans-serif; font-weight: 400; line-height: 26px;">Geliştirdiğim uygulamalar ve üzerinde çalıştığım kişisel web sitesi.</div>
+      <div style="width: 398px; height: 145px; left: 776px; top: 1px; position: absolute; background: #007B04; border-radius: 20px">
+        <div style="left: 24px; top: 20px; position: absolute; color: #D3E1EC; font-size: 11px; font-family: Inter, sans-serif; font-weight: 700; line-height: 16px; letter-spacing: 1.45px;">PROJE ÖZETİ</div>
+        <div style="left: 24px; top: 44px; position: absolute; color: white; font-size: 46px; font-family: Inter, sans-serif; font-weight: 700; line-height: 56px;">03</div>
+        <div style="left: 205px; top: 44px; position: absolute; color: #99F0D5; font-size: 46px; font-family: Inter, sans-serif; font-weight: 700; line-height: 56px;">01</div>
+        <div style="width: 1px; height: 73px; left: 182px; top: 48px; position: absolute; background: #3B4D5F"></div>
+        <div style="left: 26px; top: 109px; position: absolute; color: #D3E1EC; font-size: 10px; font-family: Inter, sans-serif; font-weight: 700; line-height: 14px; letter-spacing: 1.25px;">TAMAMLANDI</div>
+        <div style="left: 207px; top: 109px; position: absolute; color: #D3E1EC; font-size: 10px; font-family: Inter, sans-serif; font-weight: 700; line-height: 14px; letter-spacing: 1.25px;">DEVAM EDİYOR</div>
+      </div>
+    </div>
+
+    <div style="width: 1174px; height: 511px; left: 96px; top: 283px; position: absolute">
+      <div style="left: 0px; top: 0px; position: absolute; color: #101B2C; font-size: 25px; font-family: Inter, sans-serif; font-weight: 700; line-height: 32px;">Proje koleksiyonu</div>
+
+      <!-- 1. Satır Projeler -->
+      <div style="width: 1174px; height: 222px; left: 0px; top: 42px; position: absolute; justify-content: flex-start; align-items: flex-start; gap: 16px; display: inline-flex">
+        <!-- Proje 01: Kütüphane -->
+        <div style="flex: 1 1 0; height: 222px; position: relative; background: #79D22C; overflow: hidden; border-radius: 16px; outline: 1px #D9E1E9 solid; outline-offset: -1px">
+          <div style="width: 236px; height: 220px; left: 1px; top: 1px; position: absolute; background: #DCECE7; overflow: hidden">
+            <img style="width: 100%; height: 100%; object-fit: cover;" src="kutuphane.png" alt="Kütüphane öğrenci kayıt sistemi" />
+          </div>
+          <div style="left: 540px; top: 24px; position: absolute; color: #101B2C; font-size: 11px; font-family: Inter, sans-serif; font-weight: 700; line-height: 16px; letter-spacing: 1.40px;">01</div>
+          <div style="width: 106px; height: 26px; left: 260px; top: 22px; position: absolute; background: #E6F4EF; border-radius: 13px">
+            <div style="left: 23px; top: 5px; position: absolute; color: #19654F; font-size: 12px; font-family: Inter, sans-serif; font-weight: 600; line-height: 16px;">Tamamlandı</div>
+            <div style="width: 6px; height: 6px; left: 10px; top: 10px; position: absolute; background: #19654F; border-radius: 3px"></div>
+          </div>
+          <div style="left: 260px; top: 66px; position: absolute; color: #101B2C; font-size: 24px; font-family: Inter, sans-serif; font-weight: 700; line-height: 29px;">Kütüphane öğrenci<br/>kayıt sistemi</div>
+          <div style="width: 295px; height: 1px; left: 260px; top: 143px; position: absolute; background: #101B2C; opacity: 0.2;"></div>
+          <div style="left: 260px; top: 160px; position: absolute; color: #101B2C; font-size: 14px; font-family: Inter, sans-serif; font-weight: 600; line-height: 20px;">C++ / C#</div>
+        </div>
+
+        <!-- Proje 02: Restoran -->
+        <div style="flex: 1 1 0; height: 222px; position: relative; background: #F9CA11; overflow: hidden; border-radius: 16px; outline: 1px #D9E1E9 solid; outline-offset: -1px">
+          <div style="width: 236px; height: 220px; left: 1px; top: 1px; position: absolute; background: #F1E4D6; overflow: hidden">
+            <img style="width: 100%; height: 100%; object-fit: cover;" src="restoran.png" alt="Restoran uygulaması" />
+          </div>
+          <div style="left: 539px; top: 24px; position: absolute; color: #101B2C; font-size: 11px; font-family: Inter, sans-serif; font-weight: 700; line-height: 16px; letter-spacing: 1.40px;">02</div>
+          <div style="width: 106px; height: 26px; left: 260px; top: 22px; position: absolute; background: #E6F4EF; border-radius: 13px">
+            <div style="left: 23px; top: 5px; position: absolute; color: #19654F; font-size: 12px; font-family: Inter, sans-serif; font-weight: 600; line-height: 16px;">Tamamlandı</div>
+            <div style="width: 6px; height: 6px; left: 10px; top: 10px; position: absolute; background: #19654F; border-radius: 3px"></div>
+          </div>
+          <div style="left: 260px; top: 66px; position: absolute; color: #101B2C; font-size: 24px; font-family: Inter, sans-serif; font-weight: 700; line-height: 29px;">Restoran uygulaması</div>
+          <div style="width: 295px; height: 1px; left: 260px; top: 143px; position: absolute; background: #101B2C; opacity: 0.2;"></div>
+          <div style="left: 260px; top: 160px; position: absolute; color: #101B2C; font-size: 14px; font-family: Inter, sans-serif; font-weight: 600; line-height: 20px;">C++ / C#</div>
+        </div>
+      </div>
+
+      <!-- 2. Satır Projeler -->
+      <div style="width: 1174px; height: 222px; left: 0px; top: 280px; position: absolute; justify-content: flex-start; align-items: flex-start; gap: 16px; display: inline-flex">
+        <!-- Proje 03: Araç Kiralama -->
+        <div style="flex: 1 1 0; height: 222px; position: relative; background: #7199FF; overflow: hidden; border-radius: 16px; outline: 1px #D9E1E9 solid; outline-offset: -1px">
+          <div style="width: 236px; height: 220px; left: 1px; top: 1px; position: absolute; background: #DDE8F2; overflow: hidden">
+            <img style="width: 100%; height: 100%; object-fit: cover;" src="arackayit.png" alt="Araç kiralama sistemi" />
+          </div>
+          <div style="left: 538px; top: 24px; position: absolute; color: #101B2C; font-size: 11px; font-family: Inter, sans-serif; font-weight: 700; line-height: 16px; letter-spacing: 1.40px;">03</div>
+          <div style="width: 106px; height: 26px; left: 260px; top: 22px; position: absolute; background: #E6F4EF; border-radius: 13px">
+            <div style="left: 23px; top: 5px; position: absolute; color: #19654F; font-size: 12px; font-family: Inter, sans-serif; font-weight: 600; line-height: 16px;">Tamamlandı</div>
+            <div style="width: 6px; height: 6px; left: 10px; top: 10px; position: absolute; background: #19654F; border-radius: 3px"></div>
+          </div>
+          <div style="left: 260px; top: 66px; position: absolute; color: #101B2C; font-size: 24px; font-family: Inter, sans-serif; font-weight: 700; line-height: 29px;">Araç kiralama sistemi</div>
+          <div style="width: 295px; height: 1px; left: 260px; top: 143px; position: absolute; background: #101B2C; opacity: 0.2;"></div>
+          <div style="left: 260px; top: 160px; position: absolute; color: #101B2C; font-size: 14px; font-family: Inter, sans-serif; font-weight: 600; line-height: 20px;">C++ / C#</div>
+        </div>
+
+        <!-- Proje 04: Kişisel Web Sitesi -->
+        <div style="flex: 1 1 0; height: 222px; position: relative; background: #C95FF3; overflow: hidden; border-radius: 16px; outline: 1px #D9E1E9 solid; outline-offset: -1px">
+          <div style="width: 236px; height: 220px; left: 1px; top: 1px; position: absolute; background: #E9E2F2; overflow: hidden">
+            <img style="width: 100%; height: 100%; object-fit: cover;" src="kisisel.png" alt="Kişisel web sitesi" />
+          </div>
+          <div style="left: 538px; top: 24px; position: absolute; color: #101B2C; font-size: 11px; font-family: Inter, sans-serif; font-weight: 700; line-height: 16px; letter-spacing: 1.40px;">04</div>
+          <div style="width: 115px; height: 26px; left: 260px; top: 22px; position: absolute; background: #FFF0D9; border-radius: 13px">
+            <div style="left: 23px; top: 5px; position: absolute; color: #81490B; font-size: 12px; font-family: Inter, sans-serif; font-weight: 600; line-height: 16px;">Devam ediyor</div>
+            <div style="width: 6px; height: 6px; left: 10px; top: 10px; position: absolute; background: #81490B; border-radius: 3px"></div>
+          </div>
+          <div style="left: 260px; top: 66px; position: absolute; color: #101B2C; font-size: 24px; font-family: Inter, sans-serif; font-weight: 700; line-height: 29px;">Kişisel web sitesi</div>
+          <div style="width: 295px; height: 1px; left: 260px; top: 143px; position: absolute; background: #101B2C; opacity: 0.2;"></div>
+          <div style="left: 260px; top: 160px; position: absolute; color: #101B2C; font-size: 14px; font-family: Inter, sans-serif; font-weight: 600; line-height: 20px;">Figma · HTML · CSS</div>
+          <div style="left: 260px; top: 184px; position: absolute; color: #101B2C; font-size: 12px; font-family: Inter, sans-serif; font-weight: 400; line-height: 17px;">Tasarım ve web özelleştirme</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="width: 1366px; height: 72px; left: 0px; top: 828px; position: absolute; background: #20BA60; overflow: hidden">
+      <div style="width: 1366px; height: 1px; left: 0px; top: 0px; position: absolute; background: #3C4641"></div>
+      <div style="left: 80px; top: 25px; position: absolute; color: #DCE4DD; font-size: 14px; font-family: Inter, sans-serif; font-weight: 500; line-height: 22px;">Hüseyin Karadeniz</div>
+      <div style="left: 1144px; top: 23px; position: absolute; color: #DCE4DD; font-size: 12px; font-family: Inter, sans-serif; font-weight: 600; line-height: 18px; letter-spacing: 1.10px;">05  /  PROJELERİM SAYFASI</div>
+    </div>
+  </div>
+
+  <!-- 06 / İLETİŞİM SAYFASI -->
+  <div id="iletisim" style="width: 1366px; height: 900px; position: relative; background: #CEC946; overflow: hidden">
+    <div style="width: 1366px; height: 80px; left: 0px; top: 0px; position: absolute; background: #667416; overflow: hidden">
+      <div style="left: 47px; top: 28px; position: absolute; color: white; font-size: 17px; font-family: Inter, sans-serif; font-weight: 700; line-height: 22px;">İletişim Bilgileri Sayfası</div>
+      <div style="width: 615px; height: 44px; left: 655px; top: 18px; position: absolute; overflow: hidden">
+        <a href="#hakkimda" style="text-decoration: none; width: 69px; left: 52px; top: 12px; position: absolute; color: white; font-size: 14px; font-family: Inter, sans-serif; font-weight: 500; line-height: 20px;">Hakkımda</a>
+        <a href="#egitim" style="text-decoration: none; width: 60px; left: 153px; top: 12px; position: absolute; color: white; font-size: 14px; font-family: Inter, sans-serif; font-weight: 500; line-height: 20px;">Eğitimim</a>
+        <a href="#yeteneklerim" style="text-decoration: none; width: 91px; left: 245px; top: 12px; position: absolute; color: white; font-size: 14px; font-family: Inter, sans-serif; font-weight: 500; line-height: 20px;">Yeteneklerim</a>
+        <a href="#projelerim" style="text-decoration: none; width: 70px; left: 368px; top: 12px; position: absolute; color: white; font-size: 14px; font-family: Inter, sans-serif; font-weight: 500; line-height: 20px;">Projelerim</a>
+        <a href="#iletisim" style="text-decoration: none; width: 93px; left: 470px; top: 12px; position: absolute; color: white; font-size: 14px; font-family: Inter, sans-serif; font-weight: 500; line-height: 20px;">İletişim</a>
+      </div>
+    </div>
+
+    <div style="width: 1272px; height: 57px; left: 328px; top: 180px; position: absolute">
+      <span style="color: black; font-size: 64px; font-family: Jomolhari, serif; font-weight: 400; text-decoration: underline; line-height: 64px;">İletişim Bilgileri </span>
+      <span style="color: #6E6B00; font-size: 64px; font-family: Jomolhari, serif; font-weight: 400; text-decoration: underline; line-height: 64px;">Sayfası</span>
+    </div>
+
+    <!-- Telefon ve Adres Kutusu -->
+    <div style="width: 629px; height: 368px; left: 40px; top: 323px; position: absolute; background: #348025; overflow: hidden; border-radius: 16px; outline: 1px #D9E1E9 solid; outline-offset: -1px">
+      <div style="width: 220px; height: 220px; left: 10px; top: 10px; position: absolute; background: #FFFFFF; overflow: hidden; border-radius: 12px;">
+        <img style="width: 100%; height: 100%; object-fit: contain;" src="telefon.png" alt="Telefon ve Adres" />
+      </div>
+      <div style="left: 255px; top: 50px; position: absolute; color: black; font-size: 32px; font-family: Inter, sans-serif; font-weight: 700; line-height: 36px;">TELEFON VE ADRES</div>
+      <div style="width: 344px; height: 8px; left: 255px; top: 102px; position: absolute; background: #D9E1E9"></div>
+      <div style="left: 20px; top: 245px; position: absolute; color: black; font-size: 32px; font-family: Inter, sans-serif; font-weight: 700; line-height: 36px;">555 555 55 55</div>
+      <div style="left: 20px; top: 300px; position: absolute; color: black; font-size: 30px; font-family: Inter, sans-serif; font-weight: 700; line-height: 36px;">Mehtar çeşme sk 1904 no 3</div>
+    </div>
+
+    <!-- Gmail ve Diğer Kutusu -->
+    <div style="width: 629px; height: 368px; left: 697px; top: 323px; position: absolute; background: #37949A; overflow: hidden; border-radius: 16px; outline: 1px #D9E1E9 solid; outline-offset: -1px">
+      <div style="width: 220px; height: 220px; left: 10px; top: 10px; position: absolute; background: #FFFFFF; overflow: hidden; border-radius: 12px;">
+        <img style="width: 100%; height: 100%; object-fit: contain;" src="gmail.png" alt="E-posta" />
+      </div>
+      <div style="left: 255px; top: 50px; position: absolute; color: #00FFD5; font-size: 32px; font-family: Inter, sans-serif; font-weight: 700; line-height: 36px;">GMAİL VE DİĞER</div>
+      <div style="width: 317px; height: 8px; left: 255px; top: 102px; position: absolute; background: #D9E1E9"></div>
+      <div style="left: 20px; top: 245px; position: absolute; color: #00FFD5; font-size: 32px; font-family: Inter, sans-serif; font-weight: 700; line-height: 36px;">huseyinkaradeniz@gmail.com</div>
+      <div style="left: 20px; top: 300px; position: absolute; color: #00FFD5; font-size: 32px; font-family: Inter, sans-serif; font-weight: 700; line-height: 36px;">huseyinbeys@proton.me</div>
+    </div>
+
+    <div style="width: 1366px; height: 72px; left: 0px; top: 828px; position: absolute; background: #605D14; overflow: hidden">
+      <div style="width: 1366px; height: 1px; left: 0px; top: 0px; position: absolute; background: #3C4641"></div>
+      <div style="left: 80px; top: 25px; position: absolute; color: #DCE4DD; font-size: 14px; font-family: Inter, sans-serif; font-weight: 500; line-height: 22px;">Hüseyin Karadeniz</div>
+      <div style="left: 1144px; top: 23px; position: absolute; color: #C1CFC4; font-size: 12px; font-family: Inter, sans-serif; font-weight: 600; line-height: 18px; letter-spacing: 1.10px;">06  /  İLETİŞİM SAYFASI</div>
+    </div>
+  </div>
+
+</div>
 
 </body>
 </html>
+```[cite: 1, 2]
+
+Bu kodu `index.html` dosyana yapıştırıp kaydettiğinde menüdeki yazıların hepsi tıklanabilir olacak ve ilgili bölüme götürecek[cite: 1]. Başka bir şey eklemek veya değiştirmek istersen söyleyebilirsin.
